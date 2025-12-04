@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valoracion de proyectos</title>
+    <link rel="stylesheet" href="styles.css?v=2" />
+</head>
+
+<body>
+    <h3 style="width: 320px;">VALORACION DE PROYECTOS</h3>
+    
+    <section id="ucla">
+        <div>
+            <button id="ucla_btProyectos">Equipos</button>
+            <button id="ucla_btEvaluadores">Jurados</button>
+            <button id="ucla_btValoraciones">Valoraciones</button>
+            <button id="ucla_btReportes">Resultados</button>
+        </div>
+    </section>
+    
+    <section id="proyectos" hidden>
+        <h3>Equipos</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 80px;">ID</th>
+                    <th style="width: 200px;">Nombre Equipo</th>
+                    <th style="width: 150px;">Opciones</th> 
+                </tr>
+            </thead>
+            <tbody id="proyectos_tabla"> </tbody>
+        </table>
+        <button id="proyectos_btAgregar">Agregar</button>
+        <button id="proyectos_btVolver">Volver</button>
+    </section>
+
+    <section id="proyecto" hidden>
+        <h3><span id="proyecto_lblOpcion"></span> Equipo</h3>
+        <div class="ficha">
+            <label>ID:
+                <input type="text" id="proyecto_inId" placeholder="Ej. E001">
+            </label>
+            <label>Nombre:
+                <input type="text" id="proyecto_inNombre" style="width: 200px;" placeholder="Nombre del Equipo">
+            </label>
+            <button id="proyecto_btAceptar">Aceptar</button>
+            <button id="proyecto_btCancelar">Cancelar</button>
+        </div>
+    </section>
+
+    <section id="evaluadores" hidden>
+        <h3>Jurados</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 80px;">ID</th>
+                    <th style="width: 200px;">Nombre</th>
+                    <th style="width: 100px;">Tipo Jurado</th>
+                    <th style="width: 50px;">Pond.</th>
+                    <th style="width: 150px;">Opciones</th> 
+                </tr>
+            </thead>
+            <tbody id="evaluadores_tabla"> </tbody>
+        </table>
+        <button id="evaluadores_btAgregar">Agregar</button>
+        <button id="evaluadores_btVolver">Volver</button>
+    </section>
+
+    <section id="evaluador" hidden>
+        <h3><span id="evaluador_lblOpcion"></span> Jurado</h3>
+        <div class="ficha">
+            <label>ID:
+                <input type="text" id="evaluador_inId" style="width: 80px;" placeholder="J001">
+            </label>
+            <label>Nombre:
+                <input type="text" id="evaluador_inNombre" style="width: 200px;">
+            </label>
+            <label>Tipo:
+                <select id="evaluador_inCategoria" style="width: 150px;">
+                    <option value="" disabled selected>Seleccione...</option>
+                    <option value="Maestro">Maestro</option>
+                    <option value="Autoridad">Autoridad</option>
+                    <option value="Docente">Docente</option>
+                    <option value="Invitado">Invitado</option>
+                </select>
+            </label>
+            <button id="evaluador_btAceptar">Aceptar</button>
+            <button id="evaluador_btCancelar">Cancelar</button>
+        </div>
+    </section>
+
+    <section id="valoraciones" hidden>
+        <h3>Valoraciones</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 100px;">id_jurado</th>
+                    <th style="width: 100px;">id_equipo</th>
+                    <th style="width: 80px;">valoracion</th>
+                    <th style="width: 150px;">Opciones</th>
+                </tr>
+            </thead>
+            <tbody id="valoraciones_tabla"> </tbody>
+        </table>
+        <button id="valoraciones_btAgregar">Agregar</button>
+        <button id="valoraciones_btVolver">Volver</button>
+    </section>
+
+    <section id="valoracion" hidden>
+        <h3><span id="valoracion_lblOpcion"></span> Valoración</h3>
+        <div class="ficha">
+            <label>ID Jurado: 
+                <input type="text" id="valoracion_inIdJurado" style="width: 80px;" placeholder="J001">
+            </label>
+            <label>ID Equipo: 
+                <input type="text" id="valoracion_inIdEquipo" style="width: 80px;" placeholder="E001">
+            </label>
+            <label>Valor (0-100): 
+                <input type="number" id="valoracion_inValor" style="width: 60px;">
+            </label>
+            <br>
+            <div class="botones-pie">
+                <button id="valoracion_btAceptar">Aceptar</button>
+                <button id="valoracion_btCancelar">Cancelar</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="resultados" hidden>
+        <h3>Resultados</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>id_equipo</th>
+                    <th>nombre_equipo</th>
+                    <th>suma_ponderada</th>
+                    <th>peso_total</th>
+                    <th>puntaje_final</th>
+                </tr>
+            </thead>
+            <tbody id="resultados_tabla"> </tbody>
+        </table>
+        <button id="resultados_btVolver">Volver</button>
+    </section>
+
+    <script type="module">
+        import Cl_index from "./dist/Cl_index.js";
+        new Cl_index();
+    </script>
+</body>
+</html>

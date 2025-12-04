@@ -1,0 +1,41 @@
+﻿body { font-family: Arial, sans-serif; display: flex; justify-content: center; background-color: #f4f4f4; }
+.main-container { width: 350px; display: flex; flex-direction: column; gap: 10px; margin-top: 20px; }
+
+
+.titulo-app { background-color: rgb(1, 1, 201); color: white; text-align: center; padding: 10px; border-radius: 15px; font-weight: bold; }
+
+
+.ficha { border: 3px solid rgb(1, 1, 201); border-radius: 20px; padding: 10px; background: white; display: flex; flex-direction: column; gap: 8px; }
+
+
+button { background-color: rgb(1, 1, 201); color: white; border: none; padding: 5px 10px; border-radius: 5px; cursor: pointer; font-size: 13px; }
+button:hover { background-color: navy; }
+
+#ucla button {
+    padding: 15px 20px;   
+    font-size: 15px;      
+    font-weight: bold;
+    margin: 5px;          
+    width: 120px;
+}
+
+
+.botones-top { display: flex; gap: 5px; justify-content: center; }
+.botones-pie { display: flex; gap: 10px; margin-top: 5px; }
+.bt-grabar { margin-top: 5px; width: 100%; }
+
+
+.info-stats h4 { margin: 2px 0; color: seagreen; font-style: italic; font-weight: normal; font-size: 14px; }
+.titulo-seccion { background: rgb(1, 1, 201); color: white; text-align: center; border-radius: 10px; padding: 5px; font-weight: bold; }
+.subtitulo { text-align: center; font-weight: bold; color: rgb(1, 1, 201); margin-top: 5px; font-size: 14px; border-bottom: 1px solid #ccc; }
+
+
+table { width: 100%; border-collapse: collapse; font-size: 12px; }
+th, td { border: 1px solid black; padding: 4px; text-align: center; }
+th { background: #eee; }
+
+.form-body { display: flex; flex-direction: column; gap: 5px; margin-top: 5px; }
+label { display: flex; justify-content: space-between; font-size: 13px; align-items: center; }
+input, select { width: 65%; }
+
+.resultados-lista p { font-size: 12px; border-bottom: 1px solid #ddd; padding: 5px 0; margin: 0; }
